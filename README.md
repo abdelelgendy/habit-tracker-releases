@@ -5,8 +5,7 @@ breaks. Your data stays on your computer.
 
 ## Download
 
-**[Download the latest version](https://github.com/abdelelgendy/habit-tracker-releases/releases/latest)**:
-get `HabitTracker-Setup-<version>.exe` under *Assets* and run it.
+**[Download HabitTracker-Setup.exe](https://github.com/abdelelgendy/habit-tracker-releases/raw/main/HabitTracker-Setup.exe)** and run it.
 
 - Windows 10 or 11. No admin rights needed. Installs in seconds and starts right away.
 - Windows may say *"Windows protected your PC"* because the app isn't from a big publisher. Click
@@ -33,7 +32,7 @@ get `HabitTracker-Setup-<version>.exe` under *Assets* and run it.
 ## Privacy
 
 Everything is stored on your PC in `C:\Users\<you>\HabitTracker\`. Nothing is uploaded. The only
-network request is the update check, which reads this page's list of releases.
+network request is the update check, which reads `latest.json` on this page.
 
 ## Uninstall
 
