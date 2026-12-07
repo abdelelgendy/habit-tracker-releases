@@ -25,8 +25,11 @@ breaks. Your data stays on your computer.
 - **Tray icon** next to the clock: **green** under 3 h of screen time today, **yellow** up to 4 h,
   **red** after that. Hover it for today's numbers, click it for your dashboard.
 - **Screen-time card** every 30 minutes of total screen time.
-- **Break card** after 30 minutes non-stop, with one quick stretch. Being away 5+ minutes counts as a break.
-- **Gaming card** when gaming reaches your ideal (2 h) and again at your max (3 h).
+- **Break card** after 30 minutes non-stop (red after 45), with one quick stretch. Being away 5+ minutes counts as a break.
+- **Gaming card** at 1 h 30 m and again at your max (2 h).
+- **Goals that add up**: Social, Entertainment and Late night 30 min each, Gaming 2 h, 1-2 h of
+  productive time (job applications and Claude count), a 30-40% productive share and 1-2 breaks an
+  hour. Every cap plus the minimum productive time adds up to your 4 h limit; aim for a 3 h average.
 - **Breaks you take on your own count**, in three sizes: 1, 3 and 5+ minutes. A short break pushes
   the next card back; 5+ minutes is a real break. Cards wait for a pause in your typing.
 - **Daily overview** of yesterday when you start your day (after you sleep, not at 2 AM): a score out of 100,

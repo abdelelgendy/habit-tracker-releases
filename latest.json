@@ -1,7 +1,7 @@
 {
-  "version": "2.5.1",
+  "version": "2.6.0",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "df0d9601c824dfd8062329cede8382558eea8137c7905d0b51056fd35bf6201f",
-  "size": 14020388,
-  "notes": "The glow is back: aurora background, glass cards, mouse spotlight and status underglow."
+  "sha256": "ad8f3a4e97c3a81d6ba2e6428ba30cbcd4776c2b16d7d24465945f943258cecf",
+  "size": 14050799,
+  "notes": "Goals that add up, coloured reminder cards, clearer midnight and late-night times, and icons everywhere."
 }
