@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
+  "version": "2.4.0",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "4e54bef2cf270566399f65e317cec360b563c444ec272534d8e0b9cc60c9d10f",
-  "size": 13958456,
-  "notes": "Hears calls and videos for accurate tracking, counts breaks you take yourself, live dashboard."
+  "sha256": "a631c6b158dcfc2be5925829b2dd1f687cb67eef4165596247c81c6a083bf508",
+  "size": 13986556,
+  "notes": "Goals built in (3h screen time, 2-3h gaming), break sizes, and a daily review that tells you if you're improving."
 }

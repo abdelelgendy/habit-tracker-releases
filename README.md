@@ -20,12 +20,18 @@ breaks. Your data stays on your computer.
 
 ## What it does
 
-- **Tray icon** next to the clock: **green** under 2 h 30 of screen time today, **yellow** up to 4 h 30,
+- **Tray icon** next to the clock: **green** under 3 h of screen time today, **yellow** up to 4 h,
   **red** after that. Hover it for today's numbers, click it for your dashboard.
 - **Screen-time card** every 30 minutes of total screen time.
 - **Break card** after 30 minutes non-stop, with one quick stretch. Being away 5+ minutes counts as a break.
-- **Breaks you take on your own count.** Get up before the card comes and it notices; a quick
-  2-minute break pushes the next card back; cards wait for a pause in your typing.
+- **Gaming card** when gaming reaches your ideal (2 h) and again at your max (3 h).
+- **Breaks you take on your own count**, in three sizes: 1, 3 and 5+ minutes. A short break pushes
+  the next card back; 5+ minutes is a real break. Cards wait for a pause in your typing.
+- **Yesterday's review** when you start your day (after you sleep, not at 2 AM): a score out of 100,
+  your last 7 days, whether you're improving or slipping vs last week and on what, and one thing to
+  focus on today.
+- **Days start at midnight**, so late nights count toward the day they happen on, with each day
+  split into midnight–noon and noon–midnight.
 - **Live dashboard** in its own window: what you're doing right now and today's total ticking up,
   plus daily totals, a timeline of your day, your typical week, top apps and websites, goals and streaks.
 - **Honest numbers**: time away from the keyboard isn't counted. Videos count while sound is
