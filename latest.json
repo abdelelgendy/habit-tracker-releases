@@ -1,7 +1,7 @@
 {
-  "version": "2.6.1",
+  "version": "2.6.2",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "47dcdacaa6d96f241c727da0f0af4f0f53fbcf27165d3814fe38f2feb1d0581b",
-  "size": 14051637,
-  "notes": "Break cards come again: reading without touching the mouse no longer holds them back."
+  "sha256": "7e53ff7a2ac29c5e41d8cf5ab4f28bf9b67d05bc94119fbd8bf26b86f547bc69",
+  "size": 14053211,
+  "notes": "Walking away from Claude no longer counts the wait before Windows locks the screen."
 }
