@@ -1,7 +1,7 @@
 {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "a631c6b158dcfc2be5925829b2dd1f687cb67eef4165596247c81c6a083bf508",
-  "size": 13986556,
-  "notes": "Goals built in (3h screen time, 2-3h gaming), break sizes, and a daily review that tells you if you're improving."
+  "sha256": "cf374e2e20e4b77f529c26a5633a1627c2911f2dee91c6171e97ed02c8801eda",
+  "size": 14019732,
+  "notes": "A new look: redesigned dashboard, Today window, daily overview, reminder cards and settings, plus accuracy fixes."
 }

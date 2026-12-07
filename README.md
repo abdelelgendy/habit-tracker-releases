@@ -14,9 +14,11 @@ breaks. Your data stays on your computer.
 
 ![Reminder cards](docs/reminder-cards-preview.png)
 
-| Today window | Dashboard |
+| Today window | Daily overview |
 |---|---|
-| ![Today](docs/today-window-preview.png) | ![Dashboard](docs/dashboard-preview.png) |
+| ![Today](docs/today-window-preview.png) | ![Daily overview](docs/daily-overview-preview.png) |
+
+![Dashboard](docs/dashboard-preview.png)
 
 ## What it does
 
@@ -27,13 +29,16 @@ breaks. Your data stays on your computer.
 - **Gaming card** when gaming reaches your ideal (2 h) and again at your max (3 h).
 - **Breaks you take on your own count**, in three sizes: 1, 3 and 5+ minutes. A short break pushes
   the next card back; 5+ minutes is a real break. Cards wait for a pause in your typing.
-- **Yesterday's review** when you start your day (after you sleep, not at 2 AM): a score out of 100,
+- **Daily overview** of yesterday when you start your day (after you sleep, not at 2 AM): a score out of 100,
   your last 7 days, whether you're improving or slipping vs last week and on what, and one thing to
   focus on today.
 - **Days start at midnight**, so late nights count toward the day they happen on, with each day
   split into midnight–noon and noon–midnight.
-- **Live dashboard** in its own window: what you're doing right now and today's total ticking up,
-  plus daily totals, a timeline of your day, your typical week, top apps and websites, goals and streaks.
+- **Live dashboard** in its own window: the answer first (today's screen time vs your goal), then
+  what you're doing right now, goals and streaks, breaks, an hourly chart and timeline with hover
+  details, top apps and websites, and a sortable day-by-day table.
+- **Calm dark design** across every window: white numbers, colour only where it means something
+  (green on track, amber close, red over).
 - **Honest numbers**: time away from the keyboard isn't counted. Videos count while sound is
   playing, calls while someone is talking (e.g. Discord while you play on a console), and game
   controllers count as input. It only reads how loud your mic and speakers are, never the audio.
