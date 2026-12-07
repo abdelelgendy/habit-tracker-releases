@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
+  "version": "2.5.1",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "cf374e2e20e4b77f529c26a5633a1627c2911f2dee91c6171e97ed02c8801eda",
-  "size": 14019732,
-  "notes": "A new look: redesigned dashboard, Today window, daily overview, reminder cards and settings, plus accuracy fixes."
+  "sha256": "df0d9601c824dfd8062329cede8382558eea8137c7905d0b51056fd35bf6201f",
+  "size": 14020388,
+  "notes": "The glow is back: aurora background, glass cards, mouse spotlight and status underglow."
 }
