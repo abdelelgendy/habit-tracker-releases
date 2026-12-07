@@ -1,7 +1,7 @@
 {
-  "version": "2.6.2",
+  "version": "2.6.3",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "7e53ff7a2ac29c5e41d8cf5ab4f28bf9b67d05bc94119fbd8bf26b86f547bc69",
-  "size": 14053211,
-  "notes": "Walking away from Claude no longer counts the wait before Windows locks the screen."
+  "sha256": "160393975790a043a9b69c7799aefec949caf9b4c8734735935fa4b9a2971f67",
+  "size": 14058510,
+  "notes": "Deafened Discord calls no longer count as screen time."
 }
