@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "8b1eacda249c9736408cd378232a1bce143d2972ee5d61253d871de6a9728d27",
-  "size": 13806319,
-  "notes": "New look, new colours, screen-time and non-stop reminders, tray app."
+  "sha256": "4e54bef2cf270566399f65e317cec360b563c444ec272534d8e0b9cc60c9d10f",
+  "size": 13958456,
+  "notes": "Hears calls and videos for accurate tracking, counts breaks you take yourself, live dashboard."
 }

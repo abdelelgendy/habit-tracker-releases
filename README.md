@@ -24,10 +24,15 @@ breaks. Your data stays on your computer.
   **red** after that. Hover it for today's numbers, click it for your dashboard.
 - **Screen-time card** every 30 minutes of total screen time.
 - **Break card** after 30 minutes non-stop, with one quick stretch. Being away 5+ minutes counts as a break.
-- **Dashboard**: daily totals, a timeline of your day, your typical week, top apps and websites,
-  goals and streaks.
-- **Honest numbers**: time away from the keyboard isn't counted, but videos, game controllers
-  and calls (e.g. Discord while you play on a console) are.
+- **Breaks you take on your own count.** Get up before the card comes and it notices; a quick
+  2-minute break pushes the next card back; cards wait for a pause in your typing.
+- **Live dashboard** in its own window: what you're doing right now and today's total ticking up,
+  plus daily totals, a timeline of your day, your typical week, top apps and websites, goals and streaks.
+- **Honest numbers**: time away from the keyboard isn't counted. Videos count while sound is
+  playing, calls while someone is talking (e.g. Discord while you play on a console), and game
+  controllers count as input. It only reads how loud your mic and speakers are, never the audio.
+
+![Live strip](docs/live-strip-preview.png)
 
 ## Privacy
 
