@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
+  "version": "2.6.1",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "ad8f3a4e97c3a81d6ba2e6428ba30cbcd4776c2b16d7d24465945f943258cecf",
-  "size": 14050799,
-  "notes": "Goals that add up, coloured reminder cards, clearer midnight and late-night times, and icons everywhere."
+  "sha256": "47dcdacaa6d96f241c727da0f0af4f0f53fbcf27165d3814fe38f2feb1d0581b",
+  "size": 14051637,
+  "notes": "Break cards come again: reading without touching the mouse no longer holds them back."
 }
