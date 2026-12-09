@@ -1,7 +1,7 @@
 {
-  "version": "2.6.3",
+  "version": "2.7.0",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "160393975790a043a9b69c7799aefec949caf9b4c8734735935fa4b9a2971f67",
-  "size": 14058510,
-  "notes": "Deafened Discord calls no longer count as screen time."
+  "sha256": "305907e357ef58be5202fa0c0ccd729b69bcfeed75e5d7414efb2c1df41bcd35",
+  "size": 14074768,
+  "notes": "AI agents and macros using the PC no longer count as you; a call needs your own voice; new 'Time that wasn't you' window to take out time that wasn't you."
 }
