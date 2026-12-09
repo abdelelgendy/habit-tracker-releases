@@ -1,7 +1,7 @@
 {
-  "version": "2.7.1",
+  "version": "2.7.2",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "be6729f9cd57a1773e1099270a227cb47ea9d3584b4387a04ad9ad19e0b28d59",
-  "size": 14079075,
-  "notes": "Roblox Studio counts as Work, not Gaming (past Studio time moved too)."
+  "sha256": "cabdbe850a9d355cfbbd2a0df45e1a317cbe15e873ea9034d76f5254e7a83bc7",
+  "size": 14076589,
+  "notes": "Break cards no longer pop up while you're away, and an open card closes once you're on a real break."
 }
