@@ -1,7 +1,7 @@
 {
-  "version": "2.7.0",
+  "version": "2.7.1",
   "file": "HabitTracker-Setup.exe",
-  "sha256": "305907e357ef58be5202fa0c0ccd729b69bcfeed75e5d7414efb2c1df41bcd35",
-  "size": 14074768,
-  "notes": "AI agents and macros using the PC no longer count as you; a call needs your own voice; new 'Time that wasn't you' window to take out time that wasn't you."
+  "sha256": "be6729f9cd57a1773e1099270a227cb47ea9d3584b4387a04ad9ad19e0b28d59",
+  "size": 14079075,
+  "notes": "Roblox Studio counts as Work, not Gaming (past Studio time moved too)."
 }
